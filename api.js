@@ -20,7 +20,7 @@
   function call(method, args, token) {
     return new Promise((resolve, reject) => {
       if (!endpoint) return reject(new Error("Apps Script API 網址尚未設定。"));
-      if (!/^https:\/\/script\.google\.com\/macros\/s\/[^/]+\/exec(?:\?.*)?$/.test(endpoint))
+      if (!/^https:\/\/script\.google\.com\/(?:a\/macros\/mail\.jkes\.tc\.edu\.tw\/)?(?:macros\/)?s\/[^/]+\/exec(?:\?.*)?$/.test(endpoint))
         return reject(new Error("Apps Script API 網址格式不正確。"));
 
       const id = requestId();
