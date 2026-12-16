@@ -44,7 +44,7 @@
       const entry = {frame,form,timer:null,listener:null};
       entry.listener = function (event) {
         const data = event.data;
-        if (event.source !== frame.contentWindow || !data || data.channel !== "jk-heart-api" || data.requestId !== id) return;
+        if (!(event.origin === "null" || /^https:\/\/(?:[a-z0-9-]+-)?script\.googleusercontent\.com$/i.test(event.origin)) || !data || data.channel !== "jk-heart-api" || data.requestId !== id) return;
         cleanup(id,entry);
         if (data.ok) resolve(data.result); else reject(new Error(data.error || "Apps Script API 請求失敗。"));
       };
