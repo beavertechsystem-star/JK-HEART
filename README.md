@@ -10,7 +10,7 @@
 ## 部署狀態（2026-12-21）
 
 - GitHub Pages 已指向 `main` 分支根目錄並完成建置。
-- Apps Script 正式 Web App 已更新為 API 版本 59；原部署網址保持不變，`doGet()` 僅回傳服務狀態。
+- Apps Script 正式 Web App 已更新為 API 版本 61；原部署網址保持不變，`doGet()` 僅回傳服務狀態。
 - 前端已透過 GAS API 讀取公開成果；校內帳號登入已確認可進入主任工作區。
 - API 回覆經 HtmlService 隱藏 iframe 傳回 GitHub 頁面；前端會檢查回覆來源與隨機請求 ID。
 - 原 Apps Script 版本 32 保留為回復版本。
